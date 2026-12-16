@@ -1,13 +1,14 @@
 {
-  "currentVersion": "v1.2.0",
+  "currentVersion": "v2.0.0",
   "targetVersion": "v2.0.0",
-  "skipInitializer": false,
-  "owner": "0xC564AF154621Ee8D0589758d535511aEc8f67b40",
-  "ssvNetworkProxy": "0xc07B3E9671f884FDa67E1e7D43d952E0e1369fd8",
-  "ssvNetworkViews": "0x3234e84b7d1eE1AF8b586E26814d4e268336D142",
+  "skipInitializer": true,
+  "owner": "0x5c1D57ACcFACDc690651007154c4BdEeebACd1cB",
+  "ssvNetworkProxy": "0xA1563c18f5d95E82c5BA0512416722EA8243Ae27",
+  "ssvNetworkViews": "0xC3FB0e84883C0634E5B34186880F697a969DF58D",
   "ssvToken": "0x746C33ccC28b1363c35c09baDAF41b2FFa7E6D56",
+  "cssvToken": "0x9e3eA58444DD2fae8875b336EB4899feA5aaeCfb",
   "cooldownDuration": 604800,
-  "upgradeTimestamp": 2389830,
+  "upgradeTimestamp": 1773141056,
   "quorumBps": 7500,
   "defaultOracleIds": [
     1,
@@ -25,8 +26,9 @@
     "operatorFeeIncreaseLimit": "1000",
     "declareOperatorFeePeriod": "604800",
     "executeOperatorFeePeriod": "604800",
-    "networkFeeSSV": "382640000000",
-    "minimumLiquidationCollateralSSV": "1000000000000000000",
+    "networkFeeSSV": "0",
+    "liquidationThresholdPeriodSSV": "0",
+    "minimumLiquidationCollateralSSV": "0",
     "validatorsPerOperatorLimit": "3000",
     "unstakeCooldownDuration": "604800"
   },
@@ -36,33 +38,32 @@
     "3": "0xaBE4A01beDF8f0B5984648f2fE64a7A120Dab800",
     "4": "0xa70d0d0BE1F02cF646D5CDB6716a509A937f3EE5"
   },
-  "cssvToken": "0x6455a0d83FeB099182Fb6D024B9Ae0c2E26C0859",
-  "deployBlockNumber": 2389931,
+  "deployBlockNumber": 4185941,
   "modules": {
-    "SSVOperators": "0x230a82A11fCe6E471e372464e0f1654B725A006F",
-    "SSVClusters": "0x4D675d380016865bA537dd5162Fe13fb121e6eE9",
-    "SSVDAO": "0x89220e1bdDc2887e2d057e51eeF65c98023Ae263",
-    "SSVViews": "0xD7D89a8804165438eF66C9110dD610016E47442B",
-    "SSVOperatorsWhitelist": "0xA046BD193cc78B1BC318F2042c2c28186D298C21",
-    "SSVStaking": "0x30e9eddF53Cf946D45a85a5BFCAB4e9eDb216bBE",
-    "SSVValidators": "0x069484b31f8B61561fae55dfDa4DbD79897Fe227"
+    "SSVOperators": "0x55f6e03Ed98F6984139092584D020Ae9F4A4E1D5",
+    "SSVClusters": "0xf250958E83640dd0B459F3d4079C7592e01522db",
+    "SSVDAO": "0x04ECa82c6e066c0bB1466c96DF55e7713b8A4526",
+    "SSVViews": "0x9F53593508A596394e21a1c01355d44715043527",
+    "SSVOperatorsWhitelist": "0xFfa7FC3ED7ac73F7155b4eF99F51B3Dce16207c4",
+    "SSVStaking": "0x63a43949b91C6a4FD88E95ed25A3aaC913FD26B6",
+    "SSVValidators": "0xC131D9D8729c60CD384962D5E83bf84155DA8545"
   },
   "deployments": {
-    "ssvNetworkStakingUpgradeImplementation": "0x3019A13fbac4758Ec1fD111ACB978F44e2d52814",
-    "ssvNetworkViewsImplementation": "0xCfc6d7f14189e3D717747Be49aC331EB219829F8",
-    "cssvToken": "0x6455a0d83FeB099182Fb6D024B9Ae0c2E26C0859",
+    "ssvNetworkStakingUpgradeImplementation": "0x31a7EaB405886f9d49e18ad0FACF21dBcfF7f871",
+    "ssvNetworkViewsImplementation": "0x510CEDD13B0E3C4fC19a2267AD078E0B3a0ae40E",
+    "cssvToken": "0x9e3eA58444DD2fae8875b336EB4899feA5aaeCfb",
     "modules": {
-      "SSVOperators": "0x230a82A11fCe6E471e372464e0f1654B725A006F",
-      "SSVClusters": "0x4D675d380016865bA537dd5162Fe13fb121e6eE9",
-      "SSVDAO": "0x89220e1bdDc2887e2d057e51eeF65c98023Ae263",
-      "SSVViews": "0xD7D89a8804165438eF66C9110dD610016E47442B",
-      "SSVOperatorsWhitelist": "0xA046BD193cc78B1BC318F2042c2c28186D298C21",
-      "SSVStaking": "0x30e9eddF53Cf946D45a85a5BFCAB4e9eDb216bBE",
-      "SSVValidators": "0x069484b31f8B61561fae55dfDa4DbD79897Fe227"
+      "SSVOperators": "0x55f6e03Ed98F6984139092584D020Ae9F4A4E1D5",
+      "SSVClusters": "0xf250958E83640dd0B459F3d4079C7592e01522db",
+      "SSVDAO": "0x04ECa82c6e066c0bB1466c96DF55e7713b8A4526",
+      "SSVViews": "0x9F53593508A596394e21a1c01355d44715043527",
+      "SSVOperatorsWhitelist": "0xFfa7FC3ED7ac73F7155b4eF99F51B3Dce16207c4",
+      "SSVStaking": "0x63a43949b91C6a4FD88E95ed25A3aaC913FD26B6",
+      "SSVValidators": "0xC131D9D8729c60CD384962D5E83bf84155DA8545"
     },
     "targetNetwork": "hoodi",
-    "deployBlockNumber": 2389931,
+    "deployBlockNumber": 4185941,
     "chainId": "560048",
-    "updatedAt": "2026-03-10T12:10:14.191Z"
+    "updatedAt": "2026-12-10T15:46:51.687Z"
   }
 }
