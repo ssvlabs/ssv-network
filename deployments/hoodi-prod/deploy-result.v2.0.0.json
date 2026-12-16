@@ -1,25 +1,25 @@
 {
-  "deployer": "0xC564AF154621Ee8D0589758d535511aEc8f67b40",
+  "deployer": "0xe8c704c9C2B82ed8f124EF0ca849651629314c41",
   "chainId": "560048",
   "network": "hoodi",
-  "deployedAt": "2026-03-17T12:18:01.926Z",
-  "blockNumber": 2434756,
+  "deployedAt": "2026-12-10T18:58:26.978Z",
+  "blockNumber": 4186820,
+  "ssvToken": "0x9F5d4Ec84fC4785788aB44F9de973cF34F7A038e",
+  "ssvNetworkProxy": "0x80b1D93D1b27d0C2f6Bf11F8A29337537De575d2",
+  "ssvNetworkViews": "0x1CF2b0faf2137CeEfC308D79b0f5ed5EF8025D64",
+  "cssvToken": "0xeDcbf05860997bdedA240dfc2814654b4f781614",
   "implementations": {
-    "SSVNetworkSSVStakingUpgrade": "0x80Be9D66831Ab6a40f16c10f78a81e6CDfB15057",
-    "SSVNetworkViews": "0xf70E9396a801BabDfe972D74ECce9716f164335b"
-  },
-  "cssvToken": {
-    "address": "0x6e1a5d27361c666f681af06535c8Ac773E571d4d",
-    "deployed": false
+    "SSVNetwork": "0x27C09a185be0F50760fd5B5C1DA43bDbb4d53D26",
+    "SSVNetworkSSVStakingUpgrade": "0x6a4a2b511cCA183FF3e13Edaa4CD131475f2AFc7",
+    "SSVNetworkViews": "0x804ac0c39652930cb72128325A2E10d628313ABe"
   },
   "modules": {
-    "SSVOperators": "0x6D4AeD4a18fAb66733EE3C52Eeb795b1ef660a85",
-    "SSVClusters": "0xa5D12C6c73cA08c70D4b19575320EEAB4c22c51c",
-    "SSVDAO": "0xf3929A559Aa14C75F41Bc59BfeB5BdCEd0e2ea1D",
-    "SSVViews": "0xc3d2F9eBa309a666C8c3Fd8580365366530FC1AF",
-    "SSVOperatorsWhitelist": "0xCd273a679f617144f290B5DBe81575E221965060",
-    "SSVStaking": "0x6C9aae90F5AFF6d282cE529aEFe258EaF7bd4d70",
-    "SSVValidators": "0x3965Ebe3302b7dEC0563DaCc2f20DE5171E9ec2D"
-  },
-  "updatedAt": "2026-04-07T12:17:51.362Z"
+    "SSVOperators": "0xb0461296Fb0A6c50aF177A03F7d31D1E68377Cda",
+    "SSVClusters": "0x2505468Df0a71daB82d3d28DF476a0085A6b269d",
+    "SSVDAO": "0x4F72714CcBFcAa1b2eBF8c2EeA7d5439ebec6ce9",
+    "SSVViews": "0x5310Ca73Ac38f51D21db31E53c84Ad19b8b27a78",
+    "SSVOperatorsWhitelist": "0x3bA574aCE56C691BAD29AB4d67E0c384cd7c3065",
+    "SSVStaking": "0xf7678D63Ba80367e263Ab540b4328a4E690A1b05",
+    "SSVValidators": "0x339399fd9CDB059Dc6e3135d1283b3D3eA8a8F5E"
+  }
 }

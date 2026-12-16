@@ -2,12 +2,13 @@
   "currentVersion": "v2.0.0",
   "targetVersion": "v2.0.0",
   "skipInitializer": true,
-  "owner": "0xC564AF154621Ee8D0589758d535511aEc8f67b40",
-  "ssvNetworkProxy": "0x58410Bef803ECd7E63B23664C586A6DB72DAf59c",
-  "ssvNetworkViews": "0x5AdDb3f1529C5ec70D77400499eE4bbF328368fe",
+  "owner": "0x5c1D57ACcFACDc690651007154c4BdEeebACd1cB",
+  "ssvNetworkProxy": "0x80b1D93D1b27d0C2f6Bf11F8A29337537De575d2",
+  "ssvNetworkViews": "0x1CF2b0faf2137CeEfC308D79b0f5ed5EF8025D64",
   "ssvToken": "0x9F5d4Ec84fC4785788aB44F9de973cF34F7A038e",
+  "cssvToken": "0xeDcbf05860997bdedA240dfc2814654b4f781614",
   "cooldownDuration": 604800,
-  "upgradeTimestamp": 2219200,
+  "upgradeTimestamp": 1771497638,
   "quorumBps": 7500,
   "defaultOracleIds": [
     1,
@@ -21,11 +22,13 @@
     "minOperatorEthFee": "1065200000",
     "minimumLiquidationCollateralEth": "940000000000000",
     "liquidationThresholdPeriod": "35800",
+    "minBlocksBetweenUpdates": 0,
     "operatorFeeIncreaseLimit": "1000",
     "declareOperatorFeePeriod": "604800",
     "executeOperatorFeePeriod": "604800",
-    "networkFeeSSV": "382640000000",
-    "minimumLiquidationCollateralSSV": "1000000000000000000",
+    "networkFeeSSV": "0",
+    "liquidationThresholdPeriodSSV": "0",
+    "minimumLiquidationCollateralSSV": "0",
     "validatorsPerOperatorLimit": "3000",
     "unstakeCooldownDuration": "604800"
   },
@@ -35,33 +38,32 @@
     "3": "0xef6d2263a1d96eac2a4530ba327bcc2e6c948feb",
     "4": "0xFe33f6cb66ee2A85748458556D6ccEC3716D2173"
   },
-  "cssvToken": "0x6e1a5d27361c666f681af06535c8Ac773E571d4d",
-  "deployBlockNumber": 2266091,
+  "deployBlockNumber": 4186886,
   "modules": {
-    "SSVOperators": "0x2E3F725C5B3954978FA5fc6f05195B32f2Cc6657",
-    "SSVClusters": "0xddA2b40DE56b1a3e7F2868580A431b8044d89b20",
-    "SSVDAO": "0xa47Be8062aCbB3Bc816bf7e186d3cE11537F1A66",
-    "SSVViews": "0xcF4074E0cfF1F41aa49117b4E3447AD8356bc199",
-    "SSVOperatorsWhitelist": "0xfb71359DA4b2268cB2950740abD994407E241483",
-    "SSVStaking": "0x871d5A127C7FAA5070E36A364BCED3E5728d5614",
-    "SSVValidators": "0x579cA021C1C9DAc52Fd61D36E7730CeA5c8ddd5b"
+    "SSVOperators": "0xb0461296Fb0A6c50aF177A03F7d31D1E68377Cda",
+    "SSVClusters": "0x2505468Df0a71daB82d3d28DF476a0085A6b269d",
+    "SSVDAO": "0x4F72714CcBFcAa1b2eBF8c2EeA7d5439ebec6ce9",
+    "SSVViews": "0x5310Ca73Ac38f51D21db31E53c84Ad19b8b27a78",
+    "SSVOperatorsWhitelist": "0x3bA574aCE56C691BAD29AB4d67E0c384cd7c3065",
+    "SSVStaking": "0xf7678D63Ba80367e263Ab540b4328a4E690A1b05",
+    "SSVValidators": "0x339399fd9CDB059Dc6e3135d1283b3D3eA8a8F5E"
   },
   "deployments": {
-    "ssvNetworkStakingUpgradeImplementation": "0x0a18da6EDAF94b146e8C305425b242d232B929d2",
-    "ssvNetworkViewsImplementation": "0x6200cFa8b7EdcD5289AbA464e602AFDCe6c4385c",
-    "cssvToken": "0x6e1a5d27361c666f681af06535c8Ac773E571d4d",
+    "ssvNetworkStakingUpgradeImplementation": "0xcd2974055Bf18C8Dcd0e8C74E8FB7290e196C29d",
+    "ssvNetworkViewsImplementation": "0x38DeC2d6db54289Cd73e512F9429Cc6646Bd2F03",
+    "cssvToken": "0xeDcbf05860997bdedA240dfc2814654b4f781614",
     "modules": {
-      "SSVOperators": "0x2E3F725C5B3954978FA5fc6f05195B32f2Cc6657",
-      "SSVClusters": "0xddA2b40DE56b1a3e7F2868580A431b8044d89b20",
-      "SSVDAO": "0xa47Be8062aCbB3Bc816bf7e186d3cE11537F1A66",
-      "SSVViews": "0xcF4074E0cfF1F41aa49117b4E3447AD8356bc199",
-      "SSVOperatorsWhitelist": "0xfb71359DA4b2268cB2950740abD994407E241483",
-      "SSVStaking": "0x871d5A127C7FAA5070E36A364BCED3E5728d5614",
-      "SSVValidators": "0x579cA021C1C9DAc52Fd61D36E7730CeA5c8ddd5b"
+      "SSVOperators": "0xb0461296Fb0A6c50aF177A03F7d31D1E68377Cda",
+      "SSVClusters": "0x2505468Df0a71daB82d3d28DF476a0085A6b269d",
+      "SSVDAO": "0x4F72714CcBFcAa1b2eBF8c2EeA7d5439ebec6ce9",
+      "SSVViews": "0x5310Ca73Ac38f51D21db31E53c84Ad19b8b27a78",
+      "SSVOperatorsWhitelist": "0x3bA574aCE56C691BAD29AB4d67E0c384cd7c3065",
+      "SSVStaking": "0xf7678D63Ba80367e263Ab540b4328a4E690A1b05",
+      "SSVValidators": "0x339399fd9CDB059Dc6e3135d1283b3D3eA8a8F5E"
     },
-    "targetNetwork": "local",
-    "deployBlockNumber": 2266091,
+    "targetNetwork": "hoodi",
+    "deployBlockNumber": 4186886,
     "chainId": "560048",
-    "updatedAt": "2026-02-19T11:33:48.006Z"
+    "updatedAt": "2026-12-10T19:13:06.074Z"
   }
 }
